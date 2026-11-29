@@ -469,7 +469,7 @@ function openDrawer() {
 							</Drawer>
 						</div>
 						<Separator class="my-4 h-[3px] bg-frisch-marine"></Separator>
-						<div class="py-2 text-lg font-semibold">Zusammenfassung</div>
+						<div class="py-2 text-lg font-semibold">Überblick</div>
 						<div
 							v-if="work?.summary"
 							class="prose min-w-full hyphens-auto text-black"
