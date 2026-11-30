@@ -118,7 +118,7 @@ images:
     copyright: © Matthias Schmidt / »Fundstück Privatbibliothek«
   - image: /assets/images/20241130_123142.webp
     copyright: © Anna Babka / »winterlich«
-    titel: " »Figurengarten«"
+    titel: " Pflanze im Schnee"
   - image: /assets/images/garten-mit-gräsern.webp
     titel: Gräser mit Garten
     copyright: © Anna Babka / »Die Gräser, der Garten und der Berg«
