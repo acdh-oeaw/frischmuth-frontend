@@ -1,10 +1,10 @@
 ---
-title: Tressenstein
+title: Rötelstein
 coordinates:
-  latitude: 47.62664
-  longitude: 13.78914
+  latitude: 47.6
+  longitude: 13.85
 links:
   - url: /work/19550
     title: Fingerkraut und Feenhandschuh
 ---
-»Die Konturen des Tressensteins, seine Schründe und Schneeflecken zeigen sichgestochen scharf, nicht der kleinste Schwaden greift über.« (Feenkraut und Fingerhandschuh, S. 34)
+»Es schüttet in durschsichtigen Schnüren. Tresen- und Rötelstein, Radling und Kammergebirge sind nur mehr als verblassende Umrisse erkennbar.« (Feenkraut und Fingerhandschuh, S. 18)
