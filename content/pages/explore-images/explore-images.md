@@ -98,7 +98,7 @@ images:
   - image: /assets/images/peter-clar-barbara-frischmuth.webp
     titel: Peter und Barbara
     copyright: © Anna Babka / »Peter und Barbara auf der Terrasse«
-  - copyright: © Anna Babka / »Gartenimpressionen«
+  - copyright: © Anna Babka / »winterlich I«
     titel: Gartenimpressionen
     image: /assets/images/2024-11-30-18.38.13-1.webp
   - image: /assets/images/4_24-it-consultant.webp
@@ -117,7 +117,7 @@ images:
     titel: das goldenen Tier
     copyright: © Matthias Schmidt / »Fundstück Privatbibliothek«
   - image: /assets/images/20241130_123142.webp
-    copyright: © Anna Babka / »winterlich«
+    copyright: © Anna Babka / »winterlich II«
     titel: " Pflanze im Schnee"
   - image: /assets/images/garten-mit-gräsern.webp
     titel: Gräser mit Garten
