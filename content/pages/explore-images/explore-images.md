@@ -125,4 +125,10 @@ images:
   - image: /assets/images/garten-und-haus2.webp
     copyright: © Anna Babka / »Nicht zuletzt der Phlox«
     titel: Phlox
+  - image: /assets/images/indian-summer.webp
+    copyright: © Anna Babka / »Indian Summer«
+    titel: Indian summer
+  - image: /assets/images/gräser-2.webp
+    copyright: © Anna Babka / »Gräserdichte«
+    titel: gräser II
 ---
