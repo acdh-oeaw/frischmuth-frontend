@@ -122,8 +122,8 @@ images:
   - image: /assets/images/garten-mit-gräsern.webp
     titel: Gräser mit Garten
     copyright: © Anna Babka / »Die Gräser, der Garten und der Berg«
-  - image: /assets/images/garten-und-haus2.webp
-    copyright: © Anna Babka / »Nicht zuletzt der Phlox«
+  - image: /assets/images/von-der-terrasse-aus.webp
+    copyright: © Anna Babka / »hortus amoenus«
     titel: Phlox
   - image: /assets/images/indian-summer.webp
     copyright: © Anna Babka / »Indian Summer«
