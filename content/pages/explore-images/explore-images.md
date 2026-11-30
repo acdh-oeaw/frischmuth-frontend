@@ -116,4 +116,7 @@ images:
   - image: /assets/images/fundstück-privatbibliothek.webp
     titel: das goldenen Tier
     copyright: © Matthias Schmidt / »Fundstück Privatbibliothek«
+  - image: /assets/images/2024-11-30-18.38.13-1.webp
+    copyright: © Anna Babka / »Figurengarten«
+    titel: " »Figurengarten«"
 ---
