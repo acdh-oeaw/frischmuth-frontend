@@ -1,10 +1,10 @@
 ---
-title: Bahnhof Stainach-Irdning
+title: Altausseer Traun
 coordinates:
-  latitude: 47.52959
-  longitude: 14.10647
+  latitude: 47.63333
+  longitude: 13.76667
 links:
   - title: "Fingerkraut und Feenhandschuh "
     url: /work/19550
 ---
-»Beim Umsteigen hatte ich natürlich Schwierigkeiten, vor allem inStainach-Irdning, wo es keinen Bahnstein gibt und man vom Zug springenbeziehungsweise danach die Salzkammergutbahn wieder erklingen muss.« (S. 58)
+»Wann immer ich im August am Ufer des \[sic!] Traun \[gemeint ist die Altausseer Traun; Anm.] spazierengehe, halte ich Ausschau nach den Samenständen der Bach-Nelkenwurz, *Geum rivale*, jenem auf den ersten Blick so unscheinbar wirkenden elfenhaften Gewächs. um es in meinem Garten auszusäen.« (S. 132)
