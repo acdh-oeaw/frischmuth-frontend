@@ -3,10 +3,11 @@ title: Journalistische Rezeption − Literaturkritik
 sections:
   - title: Journalistische Rezeption − Literaturkritik
     content: >-
-      ## Barbara Frischmuth in der öffentlichen Wahrnehmung
-
-
-      Wie wurde Barbara Frischmuths literarisches Werk von der zeitgenössischen Presse aufgenommen? Welche Themen, ästhetischen Verfahren und gesellschaftlichen Positionen standen im Zentrum der Kritik? Und wie wurde Barbara Frischmuth als Autorin und öffentliche Person im Laufe ihrer literarischen Laufbahn wahrgenommen und dargestellt?
+      Wie wurde Barbara Frischmuths literarisches Werk von der zeitgenössischen
+      Presse aufgenommen und welche Themen, ästhetischen Verfahren und
+      gesellschaftlichen Positionen standen im Zentrum der Kritik? Und wie wurde
+      Barbara Frischmuth als Autorin und öffentliche Person im Laufe ihrer
+      literarischen Laufbahn wahrgenommen und dargestellt?
 
 
       Das Digitale Archiv Barbara Frischmuth widmet sich der Dokumentation und wissenschaftlichen Erforschung der journalistischen Rezeption ihres Werks. In der ersten Projektphase wurde auf Grundlage der Bestände des Innsbrucker Zeitungsarchivs ein Korpus journalistischer Rezeptionszeugnisse bibliografisch erfasst. Die dokumentierten Rezensionen, Kritiken, Besprechungen und weiteren Beiträge bilden die Grundlage für die systematische Erweiterung und vertiefende Erschließung der journalistischen Rezeption in der zweiten Projektphase.
@@ -22,8 +23,6 @@ sections:
 
 
       Auf diese Weise entsteht eine differenziert erschlossene und durchsuchbare digitale Forschungsressource, die über einen klassischen Bestandskatalog hinausgeht. Sie verbindet archivalische Nachweise mit werkbezogener Dokumentation und perspektivisch mit wissenschaftlicher Rezeptionsanalyse. Damit eröffnet das Digitale Archiv Barbara Frischmuth neue Möglichkeiten, die öffentliche Wahrnehmung von Barbara Frischmuths Werk und Person sowie deren Wandel im Laufe der Zeit zu erforschen.
-
-
 
 
       ![](/assets/images/zeitungsauschnittsammlung1.gif)
