@@ -3,10 +3,14 @@ title: Journalistische Rezeption − Literaturkritik
 sections:
   - title: Journalistische Rezeption − Literaturkritik
     content: >-
-      ## Journalistische Rezeption
-
-
-      Das Digitale Archiv Barbara Frischmuth widmet sich der Dokumentation und wissenschaftlichen Erforschung der journalistischen Rezeption ihres Werks. Im Zentrum stehen Fragen nach der Wahrnehmung und Bewertung ihrer literarischen Arbeiten durch die zeitgenössische Presse, insbesondere im Hinblick auf thematische Schwerpunkte, ästhetische Verfahren und gesellschaftliche Positionierungen. Ebenso untersucht wird die Wahrnehmung und diskursive Konstruktion Barbara Frischmuths als Autorin und öffentliche Person.
+      Das Digitale Archiv Barbara Frischmuth widmet sich der Dokumentation und
+      wissenschaftlichen Erforschung der journalistischen Rezeption ihres Werks.
+      Im Zentrum stehen Fragen nach der Wahrnehmung und Bewertung ihrer
+      literarischen Arbeiten durch die zeitgenössische Presse, insbesondere im
+      Hinblick auf thematische Schwerpunkte, ästhetische Verfahren und
+      gesellschaftliche Positionierungen. Ebenso untersucht wird die Wahrnehmung
+      und diskursive Konstruktion Barbara Frischmuths als Autorin und
+      öffentliche Person.
 
 
       In der ersten Projektphase wurde auf Grundlage der Bestände des Innsbrucker Zeitungsarchivs ein Korpus journalistischer Rezeptionszeugnisse bibliografisch erfasst. Die dokumentierten Rezensionen, Kritiken, Besprechungen und weiteren Beiträge bilden die Grundlage für die systematische Erweiterung und vertiefende Erschließung der journalistischen Rezeption in der zweiten Projektphase.
