@@ -119,4 +119,7 @@ images:
   - image: /assets/images/2024-11-30-18.38.13-1.webp
     copyright: © Anna Babka / »Figurengarten«
     titel: " »Figurengarten«"
+  - image: /assets/images/garten-mit-gräsern.webp
+    titel: Gräser mit Garten
+    copyright: © Anna Babka / »Die Gräser, der Garten und der Berg«
 ---
