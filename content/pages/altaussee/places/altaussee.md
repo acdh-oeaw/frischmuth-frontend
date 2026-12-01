@@ -18,6 +18,8 @@ links:
     url: https://frischmuth-dev.acdh-dev.oeaw.ac.at/apis/apis_ontology.work/update/30383
   - title: "Ferdinand Raimund zum 175. Todestag "
     url: https://frischmuth-dev.acdh-dev.oeaw.ac.at/apis/apis_ontology.work/update/30389
+  - url: /work/19550
+    title: "Fingerkraut und Feenhandschuh "
   - title: "Garten ist das pure Leben "
     url: https://frischmuth-dev.acdh-dev.oeaw.ac.at/apis/apis_ontology.work/update/32421
   - title: Herbst in Worten

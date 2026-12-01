@@ -6,6 +6,8 @@ coordinates:
 links:
   - title: Ferdinand Raimund zum 175. Todestag
     url: https://barbarafrischmuth.com/work/30389
+  - title: Fingerkraut und Feenhandschuh
+    url: /work/19550
   - title: Herbst in Worten
     url: /work/30376
   - url: /work/19770

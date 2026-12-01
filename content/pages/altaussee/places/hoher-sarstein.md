@@ -6,6 +6,8 @@ coordinates:
 links:
   - title: "Der unwiderstehliche Garten "
     url: /work/19709
+  - title: Fingerkraut und Feenhandschuh
+    url: /work/19550
   - title: Herbst in Worten
     url: /work/30376
 ---
