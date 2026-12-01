@@ -498,7 +498,7 @@ watch(
 									<AccordionTrigger>
 										<div class="flex w-full items-center gap-2">
 											<div class="text-lg">
-												Sekundärlitertur / Rezeption
+												Sekundärliteratur / Rezeption
 												<span class="text-sm text-frisch-grey">
 													({{
 														secondaryWork != null && secondaryWork?.count > 0
@@ -727,8 +727,8 @@ watch(
 			class="fixed -translate-x-1/2 justify-end pt-4 text-sm transition md:translate-x-0"
 			:class="
 				isCheckBoxActive || hasSliderChanged
-					? 'opacity-100 translate-y-0'
-					: 'opacity-0 translate-y-5 pointer-events-none'
+					? 'translate-y-0 opacity-100'
+					: 'pointer-events-none translate-y-5 opacity-0'
 			"
 		>
 			<Button type="submit" variant="frischMarine">Filter anwenden</Button>
