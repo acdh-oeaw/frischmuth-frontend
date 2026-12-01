@@ -126,7 +126,7 @@ images:
     copyright: © Anna Babka / »hortus amoenus«
     titel: Phlox
   - image: /assets/images/indian-summer.webp
-    copyright: © Anna Babka / »Indian Summer«
+    copyright: © Anna Babka / »Das Haus im Indian Summer«
     titel: Indian summer
   - image: /assets/images/gräser-2.webp
     copyright: © Anna Babka / »Gräserdichte«
