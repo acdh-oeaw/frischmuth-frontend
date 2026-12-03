@@ -154,7 +154,7 @@ watch(() => {
 }, updateScope);
 
 watch(() => {
-	return props.longitude, props.latitude;
+	return (props.longitude, props.latitude);
 }, updateScope);
 
 function updateScope() {

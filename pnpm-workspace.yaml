@@ -1,0 +1,24 @@
+allowBuilds:
+  "@intlify/vue-i18n-bridge": true
+  "@intlify/vue-router-bridge": true
+  "@parcel/watcher": true
+  citation-js: false
+  esbuild: true
+  sharp: true
+  simple-git-hooks: true
+  vue-demi: true
+
+autoDedupe: true
+
+engineStrict: true
+
+lockfile:
+  includeResolutionSettings: true
+
+minimumReleaseAge: 1440
+
+saveTypes: true
+
+shellEmulator: true
+
+trustPolicy: no-downgrade
