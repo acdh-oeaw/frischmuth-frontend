@@ -3,24 +3,23 @@ title: Über das Projekt
 sections:
   - title: Persönliches zum Projekt
     content: >-
-      Das Projekt, wie es sich in dieser stets wachsenden, als dynamisch zu
-      beschreibenden Form darstellt, ist die Konsequenz einer jahrelangen
-      Zusammenarbeit und Freundschaft mit Barbara Frischmuth. Im Laufe der
-      unzähligen Stationen, der offiziellen wie privaten Zusammenkünfte, der
-      vielen Spaziergänge am See, bei denen geredet und gelacht, philosophiert
-      und politisiert und, naturgemäß, über Literatur diskutiert wurde, hat sich
-      etwas entwickelt, das auch nach ihrem Tod nur schwer fassbar zu zeigen, zu
-      vermitteln ist. Was vielleicht sichtbar wird, nicht zuletzt durch die sehr
-      persönlichen Fotos, die in wechselnder Abfolge auf der ›Entdecken‹-Seite
-      zu sehen sind, ist die enge Bindung des gesamten
-      Literaturwissenschaftsteams an Barbara Frischmuth, an ihr Haus, ihren
-      ›unwiderstehlichen‹ Garten und natürlich an die Hauskatze ›Socki‹.
-      Besonders die gemeinsame Zeit in ihrer ›Privatbibliothek‹, dort, wo sie
-      geschrieben, gelesen, gearbeitet hat, wird uns allen unvergesslich
-      bleiben. Möge dieses Projekt der Erinnerung an sie gerecht werden und die
-      Menschen nicht nur informieren, sondern auch staunen lassen ob der
-      Vielfalt, Tiefe, Schönheit aber auch Leichtigkeit dessen, was sie uns
-      hinterlassen hat.
+      Das Projekt, wie es sich in dieser stets wachsenden und dynamischrn Form
+      darstellt, ist die Konsequenz einer jahrelangen Zusammenarbeit und
+      Freundschaft mit Barbara Frischmuth. Im Laufe der unzähligen Stationen,
+      der offiziellen wie privaten Zusammenkünfte, der vielen Spaziergänge am
+      See, bei denen geredet und gelacht, philosophiert und politisiert und,
+      naturgemäß, über Literatur diskutiert wurde, hat sich etwas entwickelt,
+      das auch nach ihrem Tod nur schwer fassbar zu zeigen, zu vermitteln ist.
+      Was vielleicht sichtbar wird, nicht zuletzt durch die sehr persönlichen
+      Fotos, die in wechselnder Abfolge auf der ›Entdecken‹-Seite zu sehen sind,
+      ist die enge Bindung des gesamten Literaturwissenschaftsteams an Barbara
+      Frischmuth, an ihr Haus, ihren ›unwiderstehlichen‹ Garten und natürlich an
+      die Hauskatze ›Socki‹. Besonders die gemeinsame Zeit in ihrer
+      ›Privatbibliothek‹, dort, wo sie geschrieben, gelesen, gearbeitet hat,
+      wird uns allen unvergesslich bleiben. Möge dieses Projekt der Erinnerung
+      an sie gerecht werden und die Menschen nicht nur informieren, sondern auch
+      staunen lassen ob der Vielfalt, Tiefe, Schönheit aber auch Leichtigkeit
+      dessen, was sie uns hinterlassen hat.
 
 
       Anna Babka
