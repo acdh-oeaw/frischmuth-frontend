@@ -4,10 +4,20 @@
 	"license": "MIT",
 	"type": "module",
 	"engines": {
-		"node": "26.x",
-		"pnpm": "10.x"
+		"node": "^26"
 	},
-	"packageManager": "pnpm@10.2.1",
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "^26",
+			"onFail": "download"
+		},
+		"packageManager": {
+			"name": "pnpm",
+			"version": "^12",
+			"onFail": "download"
+		}
+	},
 	"scripts": {
 		"analyze": "nuxt analyze --dotenv ./.env.local",
 		"build": "nuxt build --dotenv ./.env.local",
@@ -77,7 +87,6 @@
 		"remark-parse": "^11.0.0",
 		"remark-rehype": "^11.1.2",
 		"satori": "0.33.5",
-		"shadcn-vue": "^0.11.3",
 		"sharp": "^0.35.5",
 		"tailwind-merge": "^2.6.1",
 		"to-vfile": "^8.0.0",
@@ -137,17 +146,6 @@
 		"typescript-eslint": "^8.72.2",
 		"vite": "^8.3.8",
 		"vue-tsc": "^3.3.14"
-	},
-	"pnpm": {
-		"onlyBuiltDependencies": [
-			"@intlify/vue-i18n-bridge",
-			"@intlify/vue-router-bridge",
-			"@parcel/watcher",
-			"esbuild",
-			"sharp",
-			"simple-git-hooks",
-			"vue-demi"
-		]
 	},
 	"browserslist": {
 		"development": [
