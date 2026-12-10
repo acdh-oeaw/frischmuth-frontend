@@ -3,15 +3,16 @@ title: Journalistische Rezeption − Literaturkritik
 sections:
   - title: Journalistische Rezeption − Literaturkritik
     content: >-
-      Eines der längerfristigen Ziele des Digitalen Archivs Barbara Frischmuth,
-      beginnend frühestens ab Mitte 2027, ist die umfassende Dokumentation und
-      wissenschaftliche Erforschung der journalistischen Rezeption ihres Werks.
-      So sollen Fragen nach der Wahrnehmung und Bewertung von Frischmuths
-      literarischem Schaffen durch die zeitgenössische Presse, insbesondere im
-      Hinblick auf thematische Schwerpunkte, ästhetische Verfahren und
-      gesellschaftliche Positionierungen in den Blick genommen werden. Ebenso
-      untersucht wird die Wahrnehmung und diskursive Konstruktion Barbara
-      Frischmuths als Autorin und öffentliche Person.
+      Eines der längerfristigen Ziele des Digitalen Archivs Barbara Frischmuth –
+      die Arbeiten dazu könnten frühestens ab Mitte 2027 beginnen – ist die
+      umfassende Dokumentation und wissenschaftliche Erforschung der
+      journalistischen Rezeption ihres Werks. Dabei sollen Fragen nach der
+      Wahrnehmung und Bewertung von Frischmuths literarischem Schaffen durch die
+      zeitgenössische Presse, insbesondere im Hinblick auf thematische
+      Schwerpunkte, ästhetische Verfahren und gesellschaftliche Positionierungen
+      in den Blick genommen werden. Ebenso soll die Wahrnehmung und diskursive
+      Konstruktion Barbara Frischmuths als Autorin und öffentliche Person
+      untersucht werden.
 
 
       In der ersten Projektphase wurde auf Grundlage der Bestände des Innsbrucker Zeitungsarchivs ein begrenztes Korpus journalistischer Rezeptionszeugnisse bibliografisch erfasst. Die dokumentierten Rezensionen, Kritiken, Besprechungen und weiteren Beiträge bilden die Grundlage für die systematische Erweiterung und vertiefende Erschließung der journalistischen Rezeption in der zweiten Projektphase.
