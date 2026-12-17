@@ -56,7 +56,7 @@ export default defineNuxtConfig({
 
 	vite: {
 		build: {
-			rollupOptions: {
+			rolldownOptions: {
 				external: ["sharp"],
 			},
 		},
@@ -121,9 +121,10 @@ export default defineNuxtConfig({
 
 	nitro: {
 		compressPublicAssets: true,
-		prerender: {
-			routes: ["/manifest.webmanifest", "/robots.txt", "/sitemap.xml"],
-		},
+	},
+
+	prerender: {
+		routes: ["/manifest.webmanifest", "/robots.txt", "/sitemap.xml"],
 	},
 
 	postcss: {

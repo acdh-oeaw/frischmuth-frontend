@@ -328,8 +328,7 @@ function openDrawer() {
 							v-if="editors && work?.work_type != null && work?.work_type[0]?.name == 'Sammelband'"
 							class="inline-flex gap-1 italic"
 						>
-							<span>{{ editors }}</span
-							><span>{{ "(Hg.)" }}</span>
+							<span>{{ editors }}</span><span>{{ "(Hg.)" }}</span>
 						</div>
 						<div class="pb-2">
 							<h1 class="text-xl font-semibold">
@@ -357,8 +356,8 @@ function openDrawer() {
 											id="includedin-references"
 											class="italic underline decoration-dotted transition hover:no-underline focus-visible:no-underline"
 											:href="`/work/${entry.included_in[0]?.work_id}`"
-											>{{ entry.included_in[0]?.title }}</NuxtLink
-										><span v-if="entry.included_in[0]?.publication_date"
+											>{{ entry.included_in[0]?.title }}</NuxtLink><span
+											v-if="entry.included_in[0]?.publication_date"
 											>,
 											{{
 												formatWorkPublicationDate(
