@@ -733,43 +733,15 @@ function openDrawer() {
 						</div>
 					</DetailAccordion>
 					<DetailAccordion
+						v-if="work?.physical_objects?.length"
 						id="accordion-physical-objects"
-						:disabled="!(work?.physical_objects && work?.physical_objects.length > 0)"
-						:key-value="work?.id ?? 0"
-						title="Physische Objekte"
+						:key="work.id"
+						v-slot="{ printing }"
+						:disabled="false"
+						:key-value="work.id ?? 0"
+						title="Archivmaterialien"
 					>
-						<div>
-							<div>
-								<div v-if="work?.physical_objects && work?.physical_objects.length > 0">
-									<div class="overflow-x-auto">
-										<table class="w-full table-fixed text-left">
-											<thead>
-												<tr>
-													<th class="w-1/3 pb-2 pr-4 font-semibold">Archiv</th>
-													<th class="pb-2 font-semibold">Objekt</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr v-for="thing in work?.physical_objects" :key="thing.id">
-													<td
-														class="overflow-hidden whitespace-normal break-words pb-2 pr-4 align-top"
-													>
-														{{ thing.archive?.name }}
-													</td>
-													<td class="pb-2 align-top">
-														<!-- eslint-disable-next-line vue/no-v-html -->
-														<div v-html="thing.description" />
-													</td>
-												</tr>
-											</tbody>
-										</table>
-									</div>
-								</div>
-								<div v-else class="text-sm text-muted-foreground">
-									Keine physikalischen Objekte vorhanden.
-								</div>
-							</div>
-						</div>
+						<ArchivalMaterials :objects="work.physical_objects" :printing="printing" />
 					</DetailAccordion>
 				</div>
 				<div class="hidden md:block md:bg-white md:py-8">
