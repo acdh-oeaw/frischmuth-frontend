@@ -22,7 +22,7 @@ const cloneContentForPrint = () => {
 		{ id: "print-accordion-Charaktere", title: "Charaktere" },
 		{ id: "print-accordion-Orte", title: "Orte" },
 		{ id: "print-accordion-Bezüge", title: "Bezüge" },
-		{ id: "print-accordion-Physische Objekte", title: "Physische Objekte" },
+		{ id: "print-accordion-Archivmaterialien", title: "Archivmaterialien" },
 		{ id: "print-analysis", title: "Analyse" },
 	];
 

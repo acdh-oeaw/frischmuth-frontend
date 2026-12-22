@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const props = defineProps<{
+	id?: string;
 	title: string;
 	disabled: boolean;
 	keyValue: number;
@@ -8,6 +9,7 @@ const props = defineProps<{
 
 <template>
 	<Accordion
+		:id="id"
 		:class="['font-normal', disabled ? 'text-frisch-grey' : '']"
 		collapsible
 		:disabled="disabled"
@@ -18,11 +20,11 @@ const props = defineProps<{
 				<div class="text-lg font-semibold">{{ title }}</div>
 			</AccordionTrigger>
 			<AccordionContent class="text-base">
-				<slot />
+				<slot :printing="false" />
 			</AccordionContent>
 		</AccordionItem>
 	</Accordion>
 	<div :id="disabled ? '' : 'print-accordion-' + props.title" class="sr-only print:not-sr-only">
-		<slot />
+		<slot :printing="true" />
 	</div>
 </template>
